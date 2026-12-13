@@ -148,7 +148,7 @@ export function CstdSiteChrome({ locale, page, children, immersive = false }: { 
               <span data-cstd-deep-brand className="block font-mono text-xs font-black text-white">
                 {cstdThemes.map((candidate) => <span key={candidate.id} data-cstd-theme-meta-copy={candidate.id}>{candidate.brand[locale]}</span>)}
               </span>
-              <span data-cstd-deep-edition className="mt-0.5 block font-mono text-[11px] font-bold text-[#68757b]">
+              <span data-cstd-deep-edition className="mt-0.5 block font-mono text-[11px] font-bold text-[color:var(--cstd-world-muted)]">
                 {cstdThemes.map((candidate) => <span key={candidate.id} data-cstd-theme-meta-copy={candidate.id}>{candidate.edition[locale]}</span>)}
               </span>
             </span>
