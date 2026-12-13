@@ -190,7 +190,7 @@ test("CSTD runs one deterministic worker example and keeps notes directly readab
 });
 
 test("CSTD embeds the matching executable replay in deep cases", async ({ page }) => {
-  test.skip(!Number(process.env.CI), "Skipped locally: covered by CI runners.");
+  test.skip(process.env.CI !== "true" && process.env.CI !== "1", "Run the replay check in CI only.");
   const browserIssues = captureBrowserIssues(page);
   await page.goto("/work/rocodex-platform", { waitUntil: "domcontentloaded" });
   // The case-film interactions are world-agnostic; run them in the neon world.
